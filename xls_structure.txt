@@ -1,0 +1,24 @@
+--- Structure of safe_ora_2015.xls ---
+Shape: (10, 8)
+First 20 rows, first 15 columns:
+                                                        0         1          2          3         4         5                        6         7
+0   官方储备资产（2015.06-2015.12）\n     Official reserve assets       NaN        NaN        NaN       NaN       NaN                      NaN       NaN
+1                                                     NaN       NaN        NaN        NaN       NaN       NaN  单位：亿美元 \nUS$ 100million       NaN
+2                                                 项目 Item   2015.06    2015.07    2015.08   2015.09   2015.10                  2015.11   2015.12
+3                                                     NaN       NaN        NaN        NaN       NaN       NaN                      NaN       NaN
+4                 1.外汇储备 \n    Foreign currency reserves   36938.38  36513.10   35573.81   35141.20  35255.07                 34382.84  33303.62
+5                    2.基金组织储备头寸\n    IMF reserve position     45.67     43.73      47.27      46.89     46.38                    45.96     45.47
+6                                       3.特别提款权\n    SDRs    105.45    104.60     105.29     104.68    103.61                   101.79    102.84
+7                                         4.黄金\n    Gold     623.97    592.38     617.95     611.89    632.61                   595.22    601.91
+8                   5.其他储备资产  \n    Other reserve assets       0.00      0.68      -2.48      -1.96      2.63                     3.96      7.27
+9                                         合计\n      Total  37713.47  37254.48   36341.84   35902.70  36040.29                 35129.78  34061.11
+
+Match found at row 4:
+0    1.外汇储备 \n    Foreign currency reserves 
+1                                   36938.38
+2                                  36513.10 
+3                                  35573.81 
+4                                    35141.2
+5                                   35255.07
+6                                   34382.84
+7                                   33303.62

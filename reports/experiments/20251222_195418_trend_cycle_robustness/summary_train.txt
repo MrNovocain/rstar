@@ -1,0 +1,28 @@
+                           Statespace Model Results                           
+==============================================================================
+Dep. Variable:        Real_Rate_Proxy   No. Observations:                  112
+Model:                TrendCycleModel   Log Likelihood                -188.168
+Date:                Mon, 22 Dec 2025   AIC                            388.335
+Time:                        19:54:18   BIC                            404.646
+Sample:                    07-01-2015   HQIC                           394.953
+                         - 10-01-2024                                         
+Covariance Type:                  opg                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+sigma2_eps     0.0024     29.615   8.17e-05      1.000     -58.042      58.047
+sigma2_r       0.0019     88.844   2.16e-05      1.000    -174.130     174.134
+sigma2_z       1.1585      0.156      7.422      0.000       0.853       1.464
+phi            1.3758      0.404      3.402      0.001       0.583       2.168
+beta_0         1.0559         -0       -inf      0.000       1.056       1.056
+beta_1         4.5269         -0       -inf      0.000       4.527       4.527
+===================================================================================
+Ljung-Box (L1) (Q):                   0.79   Jarque-Bera (JB):                10.59
+Prob(Q):                              0.37   Prob(JB):                         0.01
+Heteroskedasticity (H):               1.22   Skew:                            -0.22
+Prob(H) (two-sided):                  0.54   Kurtosis:                         4.44
+===================================================================================
+
+Warnings:
+[1] Covariance matrix calculated using the outer product of gradients (complex-step).
+[2] Covariance matrix is singular or near-singular, with condition number    inf. Standard errors may be unstable.

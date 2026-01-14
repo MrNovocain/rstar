@@ -1,0 +1,33 @@
+paths:
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  outputs: "outputs"
+  figures: "figures"
+
+data:
+  # Frequency: M for monthly, Q for quarterly
+  freq: "M" 
+  start_date: "2017-04-01"
+  end_date: "2023-12-31"
+
+model:
+  baseline:
+    initial_q: 0.1
+    initial_h: 0.1
+  open_constrained:
+    initial_q: 0.1
+    initial_h: 0.1
+    initial_kappa: 0.0 # Initial guess for sensitivity
+
+variables:
+  # Define column names or codes
+  nominal_rate: "SHIBOR_3M" # Proxy
+  inflation: "CPI_YOY"
+  external:
+    - "REER_CHANGE"
+    - "RESERVES_CHANGE"
+
+rolling:
+  window_type: "expanding"
+  min_window: 24
+  step: 1

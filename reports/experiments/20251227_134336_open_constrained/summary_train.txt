@@ -1,0 +1,25 @@
+                           Statespace Model Results                           
+==============================================================================
+Dep. Variable:        Real_Rate_Proxy   No. Observations:                   81
+Model:                 OpenRStarModel   Log Likelihood                 -72.749
+Date:                Sat, 27 Dec 2025   AIC                            153.498
+Time:                        13:43:37   BIC                            163.075
+Sample:                    04-30-2017   HQIC                           157.340
+                         - 12-31-2023                                         
+Covariance Type:                  opg                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+sigma2_eps  3.386e-09      0.031   1.11e-07      1.000      -0.060       0.060
+sigma2_eta     0.2968      0.063      4.703      0.000       0.173       0.420
+beta_0        -0.0949      0.054     -1.769      0.077      -0.200       0.010
+beta_1         0.0553      0.064      0.859      0.390      -0.071       0.181
+===================================================================================
+Ljung-Box (L1) (Q):                   5.71   Jarque-Bera (JB):                 0.92
+Prob(Q):                              0.02   Prob(JB):                         0.63
+Heteroskedasticity (H):               1.17   Skew:                             0.23
+Prob(H) (two-sided):                  0.69   Kurtosis:                         3.24
+===================================================================================
+
+Warnings:
+[1] Covariance matrix calculated using the outer product of gradients (complex-step).

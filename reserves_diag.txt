@@ -1,0 +1,50 @@
+--- Extraction Log ---
+File safe_ora_2015.xls: Extracted 4/12 months
+File safe_ora_2016.xlsx: Extracted 12/12 months
+File safe_ora_2017.xlsx: Extracted 12/12 months
+File safe_ora_2018.xls: Extracted 12/12 months
+File safe_ora_2019.xls: Extracted 12/12 months
+File safe_ora_2020.xls: Extracted 12/12 months
+File safe_ora_2021.xlsx: Extracted 12/12 months
+File safe_ora_2022.xlsx: Extracted 12/12 months
+File safe_ora_2023.xlsx: Extracted 12/12 months
+File safe_ora_2024.xlsx: Extracted 11/12 months
+File safe_ora_2025.xlsx: Extracted 11/12 months
+
+--- Reserves Series (Raw after extraction) ---
+2015-01-31    3693.838
+2015-02-28    3557.381
+2015-03-31    3525.507
+2015-04-30    3330.362
+2015-05-31         NaN
+                ...   
+2025-08-31    3322.154
+2025-09-30    3338.658
+2025-10-31    3343.343
+2025-11-30    3346.372
+2025-12-31         NaN
+Freq: ME, Length: 132, dtype: float64
+
+--- NaNs in Reserves (after 2015-07) ---
+2015-07-31   NaN
+2015-08-31   NaN
+2015-09-30   NaN
+2015-10-31   NaN
+2015-11-30   NaN
+2015-12-31   NaN
+2024-12-31   NaN
+2025-12-31   NaN
+dtype: float64
+
+--- Reserves Change (Diff) ---
+2015-07-31   NaN
+2015-08-31   NaN
+2015-09-30   NaN
+2015-10-31   NaN
+2015-11-30   NaN
+2015-12-31   NaN
+2016-01-31   NaN
+2024-12-31   NaN
+2025-01-31   NaN
+2025-12-31   NaN
+dtype: float64

@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: open-economy-rstar
+Version: 0.1.0
+Summary: Estimating open-economy-constrained r* for China
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: numpy
+Requires-Dist: pandas
+Requires-Dist: scipy
+Requires-Dist: statsmodels
+Requires-Dist: matplotlib
+Requires-Dist: seaborn
+Requires-Dist: pyyaml
+Requires-Dist: jupyter
+Requires-Dist: tqdm
